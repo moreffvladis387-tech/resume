@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Демонстрационный сайт выставки о современном печатном плакате.">
+  <meta name="theme-color" content="#f6f5ee">
+  <title>Печать в движении — выставка плаката</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="program.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a href="./" class="mark">ПЕЧАТЬ<span aria-hidden="true">✳</span></a>
+      <nav aria-label="Основное меню"><a href="#exhibition">Выставка</a><a href="#program">Программа</a></nav>
+      <a href="../../portfolio/press/" class="project-link">К кейсу</a>
+    </div>
+  </header>
+  <main id="content">
+    <section class="shell opening" aria-labelledby="heading">
+      <div class="hero-copy">
+        <p class="date">15–16 мая · Москва</p>
+        <h1 id="heading">Печать <span>в&nbsp;движении</span></h1>
+        <p class="intro">Выставка о современном плакате, бумаге и способах тиражной печати.</p>
+        <a class="button" href="#program">Смотреть программу</a>
+      </div>
+      <figure class="hero-art">
+        <img src="../../img/press-hero.webp" alt="Синяя лента в технике ризографии на светлой бумаге" width="1440" height="960" fetchpriority="high">
+      </figure>
+    </section>
+    <section class="manifest" id="exhibition" aria-labelledby="exhibition-title">
+      <div class="shell manifest-inner">
+        <h2 id="exhibition-title">От оттиска<br>к плакату</h2>
+        <p>Одна и та же композиция меняется в зависимости от бумаги, плотности краски и способа печати. На выставке можно сравнить ризографию, шелкографию и цифровой тираж, а на встречах поговорить с теми, кто работает с этими техниками.</p>
+      </div>
+    </section>
+    <section class="shell program" id="program" aria-labelledby="program-heading">
+      <div class="program-heading">
+        <h2 id="program-heading">Программа</h2>
+        <div class="days" role="group" aria-label="Выбрать день программы" hidden>
+          <button type="button" data-day="day-one" aria-pressed="true" aria-controls="day-one">15 мая</button>
+          <button type="button" data-day="day-two" aria-pressed="false" aria-controls="day-two">16 мая</button>
+        </div>
+      </div>
+      <section id="day-one" class="schedule" aria-label="Программа 15 мая">
+        <h3 class="day-title">15 мая</h3>
+        <details><summary><time datetime="12:00">12:00</time><b>Как читать печатный плакат</b><span>Экскурсия</span></summary><p>Разбираем, как бумага, формат и цвет меняют восприятие плаката.</p></details>
+        <details><summary><time datetime="14:30">14:30</time><b>Два цвета на ризографе</b><span>Практикум</span></summary><p>Собираем двухцветную композицию и наблюдаем, как накладываются краски при печати.</p></details>
+        <details><summary><time datetime="17:00">17:00</time><b>Плакат в городской среде</b><span>Лекция</span></summary><p>Обсуждаем, как место размещения влияет на масштаб, типографику и цвет.</p></details>
+      </section>
+      <section id="day-two" class="schedule" aria-label="Программа 16 мая">
+        <h3 class="day-title">16 мая</h3>
+        <details><summary><time datetime="12:30">12:30</time><b>Бумага как часть композиции</b><span>Экскурсия</span></summary><p>Сравниваем пробные оттиски на разных типах бумаги.</p></details>
+        <details><summary><time datetime="15:00">15:00</time><b>От оригинала к тиражу</b><span>Лекция</span></summary><p>Смотрим, что меняется на пути от цифрового макета до тиражного экземпляра.</p></details>
+        <details><summary><time datetime="17:30">17:30</time><b>Открытый разбор плакатов</b><span>Встреча</span></summary><p>Разбираем несколько работ из экспозиции по композиции, иерархии и цвету.</p></details>
+      </section>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <p>Концепт выставки для портфолио. Программа демонстрационная.</p>
+      <a href="../../portfolio/press/">Вернуться к кейсу</a>
+    </div>
+  </footer>
+</body>
+</html>

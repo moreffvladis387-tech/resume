@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Демонстрационный интернет-магазин коллекции интерьерного света.">
+  <meta name="theme-color" content="#f6f4eb">
+  <title>Тихий свет — интерьерные светильники</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Prata&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./">Тихий свет</a>
+      <nav aria-label="Основное меню"><a href="#catalog">Каталог</a><a href="#collection">О коллекции</a></nav>
+      <button type="button" class="cart-button" data-open-cart hidden>Корзина <span data-cart-count>0</span></button>
+    </div>
+  </header>
+  <main id="content">
+    <section class="shop-hero" aria-labelledby="heading">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Интерьерные светильники</p>
+          <h1 id="heading">Мягкий свет<br>для дома</h1>
+          <p>Настольные и подвесные светильники для чтения, ужина и спокойного вечера.</p>
+          <a class="button" href="#catalog">Смотреть каталог</a>
+        </div>
+        <figure class="hero-photo">
+          <img src="../../img/light-torso.webp" alt="Бордовая настольная лампа на светлом камне" width="1440" height="960" fetchpriority="high">
+          <figcaption>Торс · настольная лампа</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="shell catalog" id="catalog" aria-labelledby="catalog-heading">
+      <div class="catalog-heading">
+        <h2 id="catalog-heading">Светильники</h2>
+        <div class="catalog-filters" role="group" aria-label="Тип светильника" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="table" aria-pressed="false">Настольные</button>
+          <button type="button" data-filter="pendant" aria-pressed="false">Подвесные</button>
+        </div>
+      </div>
+      <p class="sr-only" aria-live="polite" data-filter-result></p>
+      <div class="products">
+        <article class="product" data-sku="torso" data-type="table" data-price="14900" data-detail="Лакированный металл, Ø 32 см. Низкий купол направляет свет вниз и подходит для чтения.">
+          <img src="../../img/light-torso.webp" alt="Настольная лампа Торс из бордового металла" width="1440" height="960" loading="lazy">
+          <div class="product-text"><div><p>Настольная лампа</p><h3>Торс</h3></div><b>14 900 ₽</b></div>
+          <button type="button" data-product="torso" aria-label="Подробнее о светильнике Торс" hidden>Подробнее</button>
+        </article>
+        <article class="product" data-sku="orbit" data-type="table" data-price="11900" data-detail="Матовое стекло и глазурованная керамика, Ø 24 см. Плафон даёт мягкий рассеянный свет.">
+          <img src="../../img/light-orbit.webp" alt="Настольная лампа Орбита со сферическим матовым плафоном" width="900" height="1125" loading="lazy">
+          <div class="product-text"><div><p>Настольная лампа</p><h3>Орбита</h3></div><b>11 900 ₽</b></div>
+          <button type="button" data-product="orbit" aria-label="Подробнее о светильнике Орбита" hidden>Подробнее</button>
+        </article>
+        <article class="product" data-sku="line" data-type="pendant" data-price="24900" data-detail="Матовая бронза и молочный рассеиватель, длина 90 см. Равномерно освещает обеденный стол.">
+          <img src="../../img/light-line.webp" alt="Длинный подвесной светильник Линия из матовой бронзы" width="900" height="1125" loading="lazy">
+          <div class="product-text"><div><p>Подвесной светильник</p><h3>Линия</h3></div><b>24 900 ₽</b></div>
+          <button type="button" data-product="line" aria-label="Подробнее о светильнике Линия" hidden>Подробнее</button>
+        </article>
+      </div>
+    </section>
+    <section class="collection" id="collection" aria-labelledby="collection-heading">
+      <div class="shell collection-inner">
+        <h2 id="collection-heading">О коллекции</h2>
+        <p>Три формы света для разных зон дома. «Торс» направляет свет на рабочую плоскость, «Орбита» создаёт рассеянное освещение, «Линия» рассчитана на длинный стол.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <p>Концепт для портфолио. Покупки в демо недоступны.</p>
+      <a href="../../portfolio/light/">Вернуться к кейсу</a>
+    </div>
+  </footer>
+  <p class="sr-only" role="status" data-cart-status></p>
+  <dialog class="shop-dialog" id="product-dialog" aria-labelledby="product-name">
+    <div class="dialog-toolbar"><button type="button" data-close>Закрыть</button></div>
+    <div class="dialog-product">
+      <img alt="" data-product-image>
+      <div>
+        <h2 id="product-name"></h2>
+        <p data-product-description></p>
+        <p class="price" data-product-price></p>
+        <button class="button" type="button" data-add>В корзину</button>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="shop-dialog cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="dialog-toolbar"><button type="button" data-close>Закрыть</button></div>
+    <h2 id="cart-title">Корзина</h2>
+    <div data-cart-items></div>
+    <p class="price" data-cart-total hidden></p>
+    <p class="demo-note">Это демонстрация. Оплата и оформление заказа недоступны.</p>
+  </dialog>
+</body>
+</html>
